@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="theme-{{theme}}">
+    <nav>
+        <h1 class="nav-brand">Login Site</h1>
+        <div class="nav-links">
+            <a href="/toggle-theme" class="btn">Toggle Theme</a>
+            {{#if user}}
+                <a href="/profile">Profile</a>
+                <a href="/logout">Logout</a>
+            {{else}}
+                <a href="/login">Login</a>
+            {{/if}}
+        </div>
+    </nav>
+    
+    <main>
+        {{{body}}}
+    </main>
+</body>
+</html>
